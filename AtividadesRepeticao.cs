@@ -1,5 +1,3 @@
-namespace Lista01;
-
 public class AtividadesRepeticao
 {
     // 11. Contagem progressiva

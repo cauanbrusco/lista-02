@@ -1,5 +1,3 @@
-namespace Lista01;
-
 public class AtividadesSistemas
 {
     // 19. Simulação de movimentação de caixa
